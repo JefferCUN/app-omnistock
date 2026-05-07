@@ -1,11 +1,12 @@
 <?php
 $host = 'localhost';
+$port = '8889'; // Puerto por defecto de MySQL en MAMP
 $dbname = 'omnistock';
-$username = 'root';
-$password = ''; // Configura tu password si tienes uno en MySQL
+$username = 'root'; // Usuario por defecto de MAMP
+$password = 'root'; // Contraseña por defecto de MAMP
 
 try {
-    $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $username, $password);
+    $pdo = new PDO("mysql:host=$host;port=$port;dbname=$dbname;charset=utf8", $username, $password);
     // Configurar PDO para que lance excepciones en caso de error
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     // Configurar el modo de fetch por defecto a arreglo asociativo
