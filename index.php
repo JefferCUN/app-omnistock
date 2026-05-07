@@ -62,9 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             </button>
         </form>
         
-        <div style="margin-top: 2rem; font-size: 0.875rem; color: var(--text-muted);">
-            <p>Usuario admin: <b>admin</b> | Clave: <b>admin123</b></p>
-        </div>
+
     </div>
 </body>
 </html>
